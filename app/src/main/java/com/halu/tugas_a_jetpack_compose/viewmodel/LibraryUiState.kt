@@ -7,6 +7,7 @@ data class LibraryUiState(
     val books: List<Book> = emptyList(),
     val searchQuery: String = "",
     val favoriteIds: Set<String> = emptySet(),
+    val isLoading: Boolean = true,
     val onlyAvailable: Boolean = false //Latihan Modifikasi H-2, Tambahan properti Boolean
 ) {
     val visibleBooks: List<Book>
